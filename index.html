@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thai → Spanish Translator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🇹🇭 → 🇪🇸 Thai to Spanish Translator</h1>
+
+    <label for="input-text">Thai</label>
+    <textarea id="input-text" placeholder="พิมพ์ข้อความภาษาไทยที่นี่..." maxlength="500"></textarea>
+    <div class="char-count"><span id="char-count">0</span>/500</div>
+
+    <button id="translate-btn">Translate</button>
+
+    <label for="output-text">Spanish</label>
+    <textarea id="output-text" placeholder="La traducción aparecerá aquí..." readonly></textarea>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
